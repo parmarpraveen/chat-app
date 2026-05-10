@@ -24,8 +24,8 @@ export async function login(req, res) {
       res.cookie("jwt", token, {
         maxAge: 7 * 24 * 60 * 60 * 1000,
         httpOnly: true,
-        secure: true,
-        sameSite: "Strict",
+        secure: false, // true in production false for testing on local
+        sameSite: "lax", // strict in production lax for testing
       });
 
       // Return success response

@@ -28,8 +28,8 @@ function ChatHeader() {
           <p className="text-sm opacity-70">Active now</p>
         </div>
       </div>
-      <button className="btn btn-ghost btn-circle" type="button">
-        <span className="text-base-content opacity-70">•••</span>
+      <button className="btn btn-ghost btn-circle" type="button" onClick={()=>navigate("/call")}>
+        <span className="text-base-content opacity-70">Call</span>
       </button>
     </div>
   );

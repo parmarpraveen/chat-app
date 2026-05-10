@@ -16,7 +16,7 @@ export const SocketProvider = ({ children, authUser }) => {
       }
       return;
     }
-
+    //"http://localhost:5001"
     const newSocket = io("http://localhost:5001", {
       query: { userId: authUser._id },
       reconnection: true,
